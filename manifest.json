@@ -1,0 +1,15 @@
+{
+	"name": "Simple Tab Audio Recorder",
+	"description": "Record audio from the current tab and save as MP3",
+	"version": "1.0",
+	"manifest_version": 3,
+	"permissions": ["tabCapture", "activeTab", "scripting", "downloads", "offscreen"],
+	"action": {
+		"default_popup": "popup.html",
+		"default_title": "Record Tab Audio"
+	},
+	"background": {
+		"service_worker": "background.js"
+	},
+	"host_permissions": ["<all_urls>"]
+}
